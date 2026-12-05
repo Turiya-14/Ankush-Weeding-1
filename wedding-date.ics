@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//Ankush and Akanksha//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ankush-akanksha-wedding-20261210@wedding-invitation
+DTSTAMP:20261204T000000Z
+DTSTART:20261210T070600Z
+SEQUENCE:1
+SUMMARY:Wedding of Ankush and Akanksha
+LOCATION:Upasana Lawns\, Chhatrapati Sambhajinagar-Nashik Highway\,
+  Pimpalas (Ramache)\, Niphad taluka
+DESCRIPTION:Wedding muhurta at 12:36 PM India Standard Time.
+END:VEVENT
+END:VCALENDAR
